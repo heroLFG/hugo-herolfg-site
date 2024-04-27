@@ -4,7 +4,16 @@
       <div class="avatar"><img src="{{ . | relURL }}" alt="avatar"></div>
     {{ end }}
     <h1>{{ .Site.Params.owner }}</h1>
-    <h2>husband and father doing <a href="/posts/side-projects">side projects</a></h2>
+
+    {{ if .Site.Params.custom_h2 }}
+      <h2>husband and father doing <a href="/posts/side-projects">side projects</a></h2>
+    {{ end }}
+
+    {{ if .Site.Params.hero_jesus }}
+    <p>Lights in the Darkness</p>
+    <p>Knocks at the Door</p>
+    <p>Helpful Hands</p>
+    {{ end }}
 
     {{ with .Site.Params.social }}
     <ul>
