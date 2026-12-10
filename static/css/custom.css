@@ -108,3 +108,35 @@ ul.share-icons li > * .label {
 .share-btn.pinterest:hover   { background: #AD0000; }
 .share-btn.reddit:hover      { background: #e54e00; }
 .share-btn.email:hover       { background: #363636; }
+
+/* Featured story on the home page */
+.stories {
+	margin: 5rem auto 0;
+	width: min(720px, calc(100vw - 4rem));
+}
+
+.stories h2 {
+	font-size: 2.4rem;
+	font-weight: 400;
+	margin: 0;
+	padding-bottom: 2rem;
+}
+
+.stories .video {
+	position: relative;
+	height: 0;
+	padding-bottom: 56.25%;
+}
+
+.stories .video iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+
+.stories p {
+	margin-top: 2.4rem;
+}

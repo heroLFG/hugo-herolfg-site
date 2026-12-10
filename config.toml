@@ -41,6 +41,12 @@ pygmentscodefencesguesssyntax = true
     since = 2014
     hero_jesus = true
 
+    # Featured story on the home page (YouTube video id) and the channel it links to
+    story_tagline = "Stories where history and innovation collide"
+    story_video = "poB3H_82h3c"
+    story_title = "The Khan's Horses: How Genghis Khan's Army Outran the World"
+    youtube_channel = "https://www.youtube.com/@herolfg"
+
 # Social links
 # [[params.social]]
 #    name = "Github"
