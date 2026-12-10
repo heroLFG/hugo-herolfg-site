@@ -29,7 +29,7 @@ pygmentscodefencesguesssyntax = true
 #    footercontent = "Always Learning"
 
     hidecredits = false
-    hidecopyright = false
+    hidecopyright = true
 
     rtl = false
 
@@ -37,7 +37,7 @@ pygmentscodefencesguesssyntax = true
     custom_css = ["css/custom.css"]
     colorscheme = "dark"
     hideCredits = false
-    hideCopyright = false
+    hideCopyright = true
     since = 2014
     hero_jesus = true
 
