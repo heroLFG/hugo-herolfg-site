@@ -9,20 +9,19 @@
       <h2>husband and father doing <a href="/posts/side-projects">side projects</a></h2>
     {{ end }}
 
-    {{ if .Site.Params.hero_jesus }}
-    <p>Lights in the Darkness</p>
-    <p>Knocks at the Door</p>
-    <p>Helpful Hands</p>
-    {{ end }}
+    {{ with .Site.Params.story_tagline }}<p class="lead">{{ . }}</p>{{ end }}
 
     {{ with .Site.Params.story_video }}
     <div class="stories">
-      {{ with $.Site.Params.story_tagline }}<h2>{{ . }}</h2>{{ end }}
       <div class="video">
         <iframe src="https://www.youtube-nocookie.com/embed/{{ . }}" title="{{ $.Site.Params.story_title }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
-      {{ with $.Site.Params.youtube_channel }}<p><a href="{{ . }}">More stories on YouTube</a></p>{{ end }}
+      {{ with $.Site.Params.youtube_channel }}<a class="cta" href="{{ . }}">Watch more stories on YouTube</a>{{ end }}
     </div>
+    {{ end }}
+
+    {{ if .Site.Params.hero_jesus }}
+    <p class="values"><span>Lights in the Darkness</span><span>Knocks at the Door</span><span>Helpful Hands</span></p>
     {{ end }}
 
     {{ with .Site.Params.social }}
