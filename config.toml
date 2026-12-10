@@ -39,7 +39,7 @@ pygmentscodefencesguesssyntax = true
     hideCredits = false
     hideCopyright = true
     since = 2014
-    hero_jesus = true
+    hero_jesus = false
 
     # Featured story on the home page (YouTube video id) and the channel it links to
     story_tagline = "Stories where history and innovation collide"
@@ -78,10 +78,10 @@ pygmentscodefencesguesssyntax = true
 #    name = "Contact"
 #    weight = 2
 #    url  = "contact/"
-[[menu.main]]
-    name = "Toolbox"
-    weight = 1
-    url = "toolbox/"
+#[[menu.main]]
+#    name = "Toolbox"
+#    weight = 1
+#    url = "toolbox/"
 
 [params.socialshare]
     facebook = true
