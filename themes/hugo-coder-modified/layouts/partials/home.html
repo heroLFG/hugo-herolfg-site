@@ -15,6 +15,16 @@
     <p>Helpful Hands</p>
     {{ end }}
 
+    {{ with .Site.Params.story_video }}
+    <div class="stories">
+      {{ with $.Site.Params.story_tagline }}<h2>{{ . }}</h2>{{ end }}
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/{{ . }}" title="{{ $.Site.Params.story_title }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      {{ with $.Site.Params.youtube_channel }}<p><a href="{{ . }}">More stories on YouTube</a></p>{{ end }}
+    </div>
+    {{ end }}
+
     {{ with .Site.Params.social }}
     <ul>
       {{ range sort .}}
